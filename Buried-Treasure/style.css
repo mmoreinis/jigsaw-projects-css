@@ -3,11 +3,11 @@
   width:1000px;
   height:1000px;
 }
+
 #treasure {
   background-image:url(images/treasure.gif);
   width:500px;
   height:500px;
-  position:absolute;
 }
 
 ul {
